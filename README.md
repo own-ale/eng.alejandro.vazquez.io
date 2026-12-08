@@ -19,5 +19,4 @@ https://own-ale.github.io/eng.alejandro.vazquez.io/
 
 ## Pendientes
 
-- Completar los textos marcados con `[COMPLETAR]` en `index.html`.
 - Agregar una foto en `assets/profile.jpg` (se usa en Open Graph y en los datos estructurados).
